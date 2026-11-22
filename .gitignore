@@ -1,0 +1,7 @@
+# datasets and generated outputs stay out of git (weights in models/ are tracked with Git LFS)
+data/*
+!data/.gitkeep
+!data/splits.csv
+outputs/*
+!outputs/.gitkeep
+*.zip
